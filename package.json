@@ -65,22 +65,23 @@
     "vue": "^3.5.0"
   },
   "dependencies": {
-    "@vueuse/core": "^14.4.0",
-    "axios": "^1.19.0",
-    "dayjs": "^1.11.21",
+    "@vueuse/core": "^15.0.0",
+    "axios": "^1.21.1",
+    "dayjs": "^1.11.23",
     "localforage": "^1.10.0",
-    "qs": "^6.15.3"
+    "qs": "^6.17.1"
   },
   "devDependencies": {
     "@dcloudio/types": "^3.4.32",
-    "@types/node": "^26.1.2",
+    "@types/node": "^26.6.6",
     "@types/qs": "^6.15.1",
-    "oxfmt": "^0.62.0",
-    "oxlint": "^1.77.0",
-    "typescript": "^6.0.3",
-    "vite": "^8.2.0",
-    "vite-plugin-dts": "^5.0.3",
+    "@typescript/typescript6": "6.0.2",
+    "oxfmt": "^0.78.0",
+    "oxlint": "^1.93.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vite-plugin-dts": "^5.1.2",
     "vite-plugin-node-polyfills": "^0.28.0",
-    "vitest": "^4.1.10"
+    "vitest": "^5.1.0"
   }
 }
