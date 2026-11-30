@@ -61,18 +61,13 @@
     "url": "https://github.com/hopeio/diamond/issues"
   },
   "homepage": "https://github.com/hopeio/diamond#readme",
-  "peerDependencies": {
-    "vue": "^3.5.0"
-  },
   "dependencies": {
-    "@vueuse/core": "^15.0.0",
     "axios": "^1.21.1",
     "dayjs": "^1.11.23",
     "localforage": "^1.10.0",
     "qs": "^6.17.1"
   },
   "devDependencies": {
-    "@dcloudio/types": "^3.4.32",
     "@types/node": "^26.6.6",
     "@types/qs": "^6.15.1",
     "@typescript/typescript6": "6.0.2",
