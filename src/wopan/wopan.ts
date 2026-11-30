@@ -1,6 +1,6 @@
 import {Channel, DefaultClientSecret} from "./const";
 import {decrypt, encrypt} from "../common/crypto";
-import { md5 } from '../md5'
+import { md5 } from '../common/crypto'
 import type { Fetch, HttpResponse } from '../types'
 class Client {
     private static instance: Client

@@ -2,3 +2,4 @@
 // Node 端需要时直接按文件路径引用
 export * from "./compatible";
 export * from "./crypto";
+export * from "./md5";
