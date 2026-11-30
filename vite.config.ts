@@ -31,6 +31,9 @@ function getExternal(): string[] {
     const files = fs.readdirSync(dir)
     files.forEach(file => {
         const fullPath = dir + "/" + file;
+        // pnpm 为未安装的可选依赖留下断链软链，statSync 会抛 ENOENT 打断整个 build；
+        // 断链对应的包本就不存在，不是 external，跳过即可。
+        if (!fs.existsSync(fullPath)) return;
         if (fs.statSync(fullPath).isDirectory()) {
             if (file.startsWith("@")) {
                 external = external.concat(fs.readdirSync(fullPath).map(f => file + '/' + f))
