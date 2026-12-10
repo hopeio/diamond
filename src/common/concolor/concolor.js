@@ -164,4 +164,3 @@ export function link(text, url) {
         ? OSC + '8' + SEP + SEP + url + BEL + text + OSC + '8' + SEP + SEP + BEL
         : `${text} (\u200B${url}\u200B)`;
 }
-//# sourceMappingURL=index.js.map
